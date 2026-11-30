@@ -1,0 +1,252 @@
+<!doctype html>
+<html lang="en" data-bv-report="thesis"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="ServiceNow Public Investment Thesis"><title>ServiceNow Public Investment Thesis</title>
+<style>:root {
+  color-scheme: light;
+  --paper: #fbfbfa;
+  --ink: #17202a;
+  --muted: #5f6b76;
+  --line: #d8dde2;
+}
+
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body {
+  margin: 0;
+  background: var(--paper);
+  color: var(--ink);
+  font-family: ui-sans-serif, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  line-height: 1.65;
+}
+.thesis-topbar {
+  align-items: center;
+  background: var(--paper);
+  border-bottom: 1px solid var(--line);
+  display: flex;
+  justify-content: space-between;
+  padding: .9rem clamp(1rem, 4vw, 3rem);
+  position: sticky;
+  top: 0;
+  z-index: 10;
+}
+.thesis-topbar a { color: var(--ink); font-weight: 700; text-decoration: none; }
+.thesis-topbar span { color: var(--muted); font-size: .85rem; }
+.thesis-document {
+  margin: 0 auto;
+  max-width: 920px;
+  padding: clamp(2rem, 6vw, 5rem) clamp(1rem, 4vw, 3rem);
+}
+.thesis-document h1 {
+  font-size: clamp(2.1rem, 6vw, 4.8rem);
+  letter-spacing: -.05em;
+  line-height: 1;
+  margin: 0 0 1.5rem;
+}
+.thesis-document h2 {
+  border-top: 1px solid var(--line);
+  font-size: clamp(1.35rem, 3vw, 2rem);
+  margin: 3.25rem 0 1rem;
+  padding-top: 1.25rem;
+}
+.thesis-document h3 { margin: 2rem 0 .5rem; }
+.thesis-document p, .thesis-document li { max-width: 78ch; }
+.thesis-document a { color: var(--brand, #285f8f); overflow-wrap: anywhere; }
+.thesis-document > ul:first-of-type {
+  background: #fff;
+  border-left: 4px solid var(--brand, #285f8f);
+  list-style: none;
+  margin: 1.5rem 0 2.5rem;
+  padding: 1rem 1.25rem;
+}
+.thesis-document code { overflow-wrap: anywhere; }
+.thesis-document .table-scroll {
+  max-width: 100%;
+  overflow-x: auto;
+  -webkit-overflow-scrolling: touch;
+}
+.thesis-document .table-scroll:focus-visible {
+  outline: 2px solid var(--brand, #285f8f);
+  outline-offset: 2px;
+}
+.thesis-document table {
+  border-collapse: collapse;
+  min-width: 680px;
+  width: 100%;
+}
+.thesis-document th,
+.thesis-document td {
+  border-bottom: 1px solid var(--line);
+  padding: .65rem .75rem;
+  text-align: left;
+  vertical-align: top;
+}
+.thesis-document th { background: #fff; }
+@media (max-width: 560px) {
+  .thesis-topbar { align-items: flex-start; gap: .5rem; flex-direction: column; }
+  .thesis-document { padding-top: 2.5rem; }
+}
+@media print {
+  .thesis-topbar { display: none; }
+  body { background: #fff; }
+  .thesis-document { max-width: none; padding: 0; }
+  .thesis-document .table-scroll { overflow: visible; }
+  .thesis-document table { min-width: 0; table-layout: fixed; }
+  .thesis-document tr { break-inside: avoid; }
+  .thesis-document th,
+  .thesis-document td {
+    overflow-wrap: anywhere;
+    padding: .4rem;
+    word-break: break-word;
+  }
+  a { color: inherit !important; text-decoration: none; }
+}
+
+:root { --brand:#287326; --brand-bg:#F0F8EC; --brand-dark:#032D42; }</style><style id="revision-print-pagination">
+.source-list { min-width:0; }
+.source-item { min-width:0; max-width:100%; }
+.source-item a { overflow-wrap:anywhere; word-break:break-word; }
+@media print {
+  h1, h2, h3 { break-after:avoid; page-break-after:avoid; }
+  h2 + p { break-after:avoid; page-break-after:avoid; }
+  .table-scroll, .report-body, .step-body, .thesis-document {
+    overflow:visible;
+  }
+  table {
+    min-width:0 !important;
+    width:100% !important;
+    table-layout:fixed;
+    break-inside:auto;
+    page-break-inside:auto;
+  }
+  .thesis-document table, #intrinsic-valuation-scenarios table, .embedded-thesis table {
+    table-layout:fixed;
+    break-inside:avoid;
+    page-break-inside:avoid;
+  }
+  .source-list { display:block; }
+  .source-item, .source-item a {
+    min-width:0;
+    max-width:100%;
+    overflow-wrap:anywhere;
+    word-break:break-word;
+  }
+  .step-appendix details { content-visibility:visible; }
+  .step-appendix details::details-content {
+    display:block !important;
+    content-visibility:visible !important;
+  }
+  .step-appendix details:not([open]) > :not(summary) { display:block !important; }
+  thead { display:table-header-group; }
+  thead, tr { break-inside:avoid; page-break-inside:avoid; }
+  th, td { overflow-wrap:anywhere; word-break:break-word; white-space:normal; }
+  .continuity-comparisons table, .continuity-comparisons thead,
+  .continuity-comparisons tbody { display:block; }
+  .continuity-comparisons tr {
+    display:table;
+    width:100%;
+    table-layout:fixed;
+    break-inside:avoid;
+    page-break-inside:avoid;
+  }
+  #quarterly-trajectory table, #quarterly-trajectory tbody, #quarterly-trajectory tr {
+    display:block;
+  }
+  #quarterly-trajectory thead { display:none; }
+  #quarterly-trajectory tbody tr {
+    border:1px solid var(--line);
+    padding:8px 12px;
+    margin-bottom:10px;
+    break-inside:avoid;
+    page-break-inside:avoid;
+  }
+  #quarterly-trajectory td {
+    display:grid;
+    grid-template-columns:10em minmax(0,1fr);
+    gap:10px;
+    padding:7px 0;
+    border-bottom:1px solid var(--line);
+  }
+  #quarterly-trajectory td::before {
+    content:attr(data-label);
+    color:var(--muted);
+    font-weight:650;
+  }
+  #quarterly-trajectory td[colspan] { grid-template-columns:1fr; }
+  #quarterly-trajectory td[colspan]::before { content:none; }
+  #quarterly-trajectory td:last-child { border-bottom:0; }
+}
+</style>
+  <link rel="stylesheet" href="../assets/report.css">
+</head><body>
+<header class="thesis-topbar"><div class="bv-home-cluster"><a class="bv-home" href="/"><span class="bv-report-wordmark">Biotech<span>Vision</span></span></a><a href="../index.html">Public package</a></div><span>NOW narrative thesis</span></header>
+<main class="thesis-document"><h1>Narrative Investment Thesis — ServiceNow</h1>
+<ul>
+<li><strong>Ticker:</strong> NOW</li>
+<li><strong>As of:</strong> 2026-10-30</li>
+<li><strong>Recommendation:</strong> HOLD</li>
+</ul>
+<h2>Decision Hinge</h2>
+<p>Can subscription and AI adoption improve durable profit and capital returns after compensation, integration and financing costs?</p>
+<h2>Company Thesis</h2>
+<p>Enterprise workflow subscriptions provide recurring demand and switching costs. Retention supports a provisional stable moat, while acquisition scope and AI economics require further proof.</p>
+<h2>Security Thesis and Intrinsic Framing</h2>
+<p>HOLD / no additions, with low conviction. Operating growth alone does not establish attractive intrinsic economics; decision-grade calculations coexist with WEAK scenario evidence.</p>
+<p><strong>Market-data policy:</strong> Current market price, price-based upside or downside, and reverse DCF are intentionally excluded from static reports. They are calculated only for an explicitly requested decision refresh using a public price with an exact timestamp.</p>
+<p><strong>Variant perception:</strong> The question is incremental profit and capital efficiency from AI and acquired scale, rather than headline adoption. Both stronger paid conversion and integration failure remain plausible.</p>
+<h2>Falsifiable Thesis Pillars</h2>
+<h3>1. Recurring demand</h3>
+<p>Subscription growth supports recurring demand, but renewal alone does not prove cohort expansion.</p>
+<ul>
+<li><strong>Tracked KPIs:</strong> Subscription revenue, Revenue</li>
+<li><strong>Decision thresholds:</strong> None</li>
+<li><strong>Falsifier:</strong> Comparable subscription conversion and retention deteriorate without an identifiable temporary cause.</li>
+<li><strong>Confidence:</strong> MEDIUM</li>
+<li><strong>Evidence:</strong> <a href="https://www.sec.gov/Archives/edgar/data/1373715/000137371526000096/now-20260930.htm">ServiceNow Q3 2026 Form 10-Q</a> (as of 2026-10-28)</li>
+</ul>
+<h3>2. Profitable conversion</h3>
+<p>Cash generation supports the business; compensation, acquired costs and GAAP margins constrain confidence in incremental returns.</p>
+<ul>
+<li><strong>Tracked KPIs:</strong> Operating margin, Operating cash flow, Free cash flow</li>
+<li><strong>Decision thresholds:</strong> None</li>
+<li><strong>Falsifier:</strong> Repeated deterioration in comparable operating profit and cash returns after compensation.</li>
+<li><strong>Confidence:</strong> MEDIUM</li>
+<li><strong>Evidence:</strong> <a href="https://www.sec.gov/Archives/edgar/data/1373715/000137371526000096/now-20260930.htm">ServiceNow Q3 2026 Form 10-Q</a> (as of 2026-10-28)</li>
+</ul>
+<h3>3. Capital discipline</h3>
+<p>Acquired capabilities can broaden workflows only if their returns compensate for integration and funding demands.</p>
+<ul>
+<li><strong>Tracked KPIs:</strong> Operating income / EBIT, Capital expenditures, Current Assets</li>
+<li><strong>Decision thresholds:</strong> None</li>
+<li><strong>Falsifier:</strong> Debt or integration stress rises while acquired profit and capital-return evidence remains weak.</li>
+<li><strong>Confidence:</strong> LOW</li>
+<li><strong>Evidence:</strong> <a href="https://www.sec.gov/Archives/edgar/data/1373715/000137371526000096/now-20260930.htm">ServiceNow Q3 2026 Form 10-Q</a> (as of 2026-10-28)</li>
+</ul>
+<h2>Catalysts</h2>
+<ul>
+<li><strong>Next comparable earnings evidence:</strong> Clear organic/acquired disclosures and better recurring profit conversion would strengthen the case. — <a href="https://www.sec.gov/Archives/edgar/data/1373715/000137371526000096/now-20260930.htm">ServiceNow Q3 2026 Form 10-Q</a> (as of 2026-10-28)</li>
+</ul>
+<h2>Risks and Counter-Evidence</h2>
+<ul>
+<li>
+<p><strong>Integration and financing:</strong> Acquisition costs, compensation and financing can absorb growth before it reaches owners. — <a href="https://www.sec.gov/Archives/edgar/data/1373715/000137371526000096/now-20260930.htm">ServiceNow Q3 2026 Form 10-Q</a> (as of 2026-10-28)</p>
+</li>
+<li>
+<p><strong>Government-contract exposure:</strong> An unresolved investigation can affect a material customer channel; controls are currently reported effective. — <a href="https://www.sec.gov/Archives/edgar/data/1373715/000137371526000096/now-20260930.htm">ServiceNow Q3 2026 Form 10-Q</a> (as of 2026-10-28)</p>
+</li>
+</ul>
+<h2>Valuation Read-Through</h2>
+<p>A ten-year operating FCFF framework is appropriate for an established cash-generating business, but long-term margins, reinvestment and terminal economics dominate outcomes. Public intrinsic amounts are withheld because the accepted forecast anchors have incomplete redistributable provenance. The private report retains conditional bear/base/bull values and assumptions. There are no calibrated scenario probabilities; a mechanical policy weighting is not adopted as expected value.</p>
+<h2>Acquisitions, Management, and Language</h2>
+<p>Acquisition spending and funding enlarge the business but complicate comparable margins and capital returns. Consideration, net acquisition cash outflow, intangible amortization and potential synergies are different measures; organic and acquired profit attribution is unresolved.</p>
+<p>Management explanations remain hypotheses to test against subsequent filings. Reported growth does not establish causal AI productivity. Comparable current employee productivity and cohort-level monetization are unavailable; specific call-language and Q&amp;A evidence is withheld where redistribution is unsupported.</p>
+<h2>Change Since the Previous View</h2>
+<p>Prior view: The Q2 public report already established a monitoring thesis: durable subscription and cRPO growth, an expanding large-customer cohort and AI/security adoption should translate into resilient margins and cash conversion. It explicitly requested the next quarter to test subscription/cRPO growth, large-customer expansion, operating and adjusted FCF margins, and clearer AI monetization. New evidence: Q3 subscription revenue USD3,988m versus Q2 USD 3,877m, cRPO USD13.65bn versus USD13.20bn, and 680 versus 658 customers above USD5m ACV support continued expansion. Constant-currency subscription/cRPO growth eased to 20.5%/21% from 23%/21.5%. Q3 renewal is 98%. GAAP operating margin recovered to 9.38% from 4.06% sequentially but was below 16.79% a year earlier. Standard FCF improved to USD748m from USD473m sequentially and USD578m a year earlier; lower capex helped its margin rise despite weaker YoY CFO/revenue conversion. Issuer non-GAAP operating margin 32.5% and adjusted FCF margin 20% recovered from 29.5%/16%. Acquisition attribution and AI unit economics remain unresolved. Sequential cash-flow recovery remains subject to collection and payment seasonality; one quarter does not establish a durable conversion trend. Revised view: The recurring-demand and large-customer case survives and gains additional evidence. Economic proof remains mixed: sequential operating recovery and improved standard FCF coexist with weaker YoY GAAP margins and operating-cash conversion. Retain a provisional narrow, stable moat rather than upgrading the franchise on AI claims or acquired scale. Organic growth, incremental returns, capital discipline and government-contract risk remain explicit watch items. Decision effect: The public research stance remains HOLD / no additions, with low conviction. Continue the Q2 demand-to-economics test using comparable quarterly evidence; the update does not establish a complete thesis break. Retain public operating scenarios and source-supported monitoring tests.</p>
+<h2>Monitoring and Falsification</h2>
+<p>Review subscription conversion, GAAP operating profit, cash generation, compensation, debt and acquisition scope at the next comparable filing. Proposed watch conditions are analyst review prompts, not guidance or automatic action. A material control, financing or government-contract development requires immediate reassessment.</p>
+<h2>Source Register</h2>
+<ul>
+<li><strong>continuity-b02758bd46df:</strong> <a href="https://www.sec.gov/Archives/edgar/data/1373715/000137371526000072/erq2fy26.htm">Quarterly primary evidence (2026-07-22)</a> (as of 2026-07-22)</li>
+<li><strong>release-q3:</strong> <a href="https://www.sec.gov/Archives/edgar/data/1373715/000137371526000092/erq3fy26.htm">ServiceNow Q3 2026 earnings release</a> (as of 2026-10-28)</li>
+<li><strong>sec-q3:</strong> <a href="https://www.sec.gov/Archives/edgar/data/1373715/000137371526000096/now-20260930.htm">ServiceNow Q3 2026 Form 10-Q</a> (as of 2026-10-28)</li>
+</ul><section id="canonical-investment-view" class="canonical-investment-view"><details><summary>Investment view and falsification</summary><p data-narrative-field="recommendation"><strong>Recommendation:</strong> HOLD</p><p data-narrative-field="decision_hinge"><strong>Decision hinge:</strong> Can subscription and AI adoption improve durable profit and capital returns after compensation, integration and financing costs?</p><p data-narrative-field="company_posture"><strong>Company posture:</strong> Subscription growth with weaker GAAP profit conversion</p><p data-narrative-field="security_posture"><strong>Security posture:</strong> HOLD / no additions; conditional valuation and low conviction</p><p data-narrative-field="company_thesis"><strong>Company thesis:</strong> Enterprise workflow subscriptions provide recurring demand and switching costs. Retention supports a provisional stable moat, while acquisition scope and AI economics require further proof.</p><p data-narrative-field="security_thesis"><strong>Security thesis:</strong> HOLD / no additions, with low conviction. Operating growth alone does not establish attractive intrinsic economics; decision-grade calculations coexist with WEAK scenario evidence.</p><div data-narrative-field="pillars"><h3>Thesis pillars</h3><p><strong>Recurring demand:</strong> Subscription growth supports recurring demand, but renewal alone does not prove cohort expansion.</p><p>Falsifier: Comparable subscription conversion and retention deteriorate without an identifiable temporary cause.. Confidence: MEDIUM.</p><p>Tracked KPIs: Subscription revenue, Revenue.</p><p>Decision thresholds: None.</p><p>Evidence: ServiceNow Q3 2026 Form 10-Q.</p><p><strong>Profitable conversion:</strong> Cash generation supports the business; compensation, acquired costs and GAAP margins constrain confidence in incremental returns.</p><p>Falsifier: Repeated deterioration in comparable operating profit and cash returns after compensation.. Confidence: MEDIUM.</p><p>Tracked KPIs: Operating margin, Operating cash flow, Free cash flow.</p><p>Decision thresholds: None.</p><p>Evidence: ServiceNow Q3 2026 Form 10-Q.</p><p><strong>Capital discipline:</strong> Acquired capabilities can broaden workflows only if their returns compensate for integration and funding demands.</p><p>Falsifier: Debt or integration stress rises while acquired profit and capital-return evidence remains weak.. Confidence: LOW.</p><p>Tracked KPIs: Operating income / EBIT, Capital expenditures, Current Assets.</p><p>Decision thresholds: None.</p><p>Evidence: ServiceNow Q3 2026 Form 10-Q.</p></div><div data-narrative-field="catalysts"><h3>Catalysts</h3><p><strong>Next comparable earnings evidence:</strong> Clear organic/acquired disclosures and better recurring profit conversion would strengthen the case.</p><p>Evidence: ServiceNow Q3 2026 Form 10-Q.</p></div><div data-narrative-field="risks"><h3>Risks</h3><p><strong>Integration and financing:</strong> Acquisition costs, compensation and financing can absorb growth before it reaches owners.</p><p>Evidence: ServiceNow Q3 2026 Form 10-Q.</p><p><strong>Government-contract exposure:</strong> An unresolved investigation can affect a material customer channel; controls are currently reported effective.</p><p>Evidence: ServiceNow Q3 2026 Form 10-Q.</p></div><div data-narrative-field="monitoring"><h3>Monitoring</h3><p>Review subscription conversion, GAAP operating profit, cash generation, compensation, debt and acquisition scope at the next comparable filing. Proposed watch conditions are analyst review prompts, not guidance or automatic action. A material control, financing or government-contract development requires immediate reassessment.</p><p>Profit and cash review: Review any proposed threshold breach with seasonality and acquired scope; no automatic trade.</p><p>Evidence refresh: Revisit on a material control, financing or government-contract development.</p></div><div data-narrative-field="thresholds"><h3>Decision thresholds</h3><p>metric key free_cash_flow; operator &lt;; value 0; unit currency; currency USD; basis non_gaap; scope consolidated; approval status proposed</p><p>metric key operating_margin; operator &lt;; value 0.094; unit ratio; basis gaap; scope consolidated; approval status proposed</p><p>metric key subscription_revenue; operator &lt;; value 3988000000; unit currency; currency USD; basis gaap; scope consolidated; approval status proposed</p></div><div data-narrative-field="valuation"><h3>Valuation posture</h3><p>Dashboard valuation: unavailable</p><p>Investment framing: HOLD / no additions, with low conviction. Operating growth alone does not establish attractive intrinsic economics; decision-grade calculations coexist with WEAK scenario evidence.</p><p>Current-price comparisons require a separate decision refresh.</p></div><div data-narrative-field="change_since_previous"><h3>Since the previous review</h3><p>Prior view: The Q2 public report already established a monitoring thesis: durable subscription and cRPO growth, an expanding large-customer cohort and AI/security adoption should translate into resilient margins and cash conversion. It explicitly requested the next quarter to test subscription/cRPO growth, large-customer expansion, operating and adjusted FCF margins, and clearer AI monetization. New evidence: Q3 subscription revenue USD3,988m versus Q2 USD 3,877m, cRPO USD13.65bn versus USD13.20bn, and 680 versus 658 customers above USD5m ACV support continued expansion. Constant-currency subscription/cRPO growth eased to 20.5%/21% from 23%/21.5%. Q3 renewal is 98%. GAAP operating margin recovered to 9.38% from 4.06% sequentially but was below 16.79% a year earlier. Standard FCF improved to USD748m from USD473m sequentially and USD578m a year earlier; lower capex helped its margin rise despite weaker YoY CFO/revenue conversion. Issuer non-GAAP operating margin 32.5% and adjusted FCF margin 20% recovered from 29.5%/16%. Acquisition attribution and AI unit economics remain unresolved. Sequential cash-flow recovery remains subject to collection and payment seasonality; one quarter does not establish a durable conversion trend. Revised view: The recurring-demand and large-customer case survives and gains additional evidence. Economic proof remains mixed: sequential operating recovery and improved standard FCF coexist with weaker YoY GAAP margins and operating-cash conversion. Retain a provisional narrow, stable moat rather than upgrading the franchise on AI claims or acquired scale. Organic growth, incremental returns, capital discipline and government-contract risk remain explicit watch items. Decision effect: The public research stance remains HOLD / no additions, with low conviction. Continue the Q2 demand-to-economics test using comparable quarterly evidence; the update does not establish a complete thesis break. Retain public operating scenarios and source-supported monitoring tests.</p></div></details></section></main>
+<footer class="thesis-document">Public research only. Non-public inputs and licensed-source detail are excluded.</footer></body></html>
