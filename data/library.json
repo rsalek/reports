@@ -209,6 +209,17 @@
   ],
   "reports": [
     {
+      "company": "Grab Holdings Limited",
+      "date": "2026-12-01",
+      "format_status": "current",
+      "phase": "Q3 2026 operating update",
+      "stance": "Not rated",
+      "summary": "Public filings review of marketplace margins, Financial Services profitability and cash conversion. No valuation or investment recommendation.",
+      "ticker": "GRAB",
+      "url": "docs/grab-q3-2026-operating-update.html",
+      "valuation": "Valuation not established"
+    },
+    {
       "company": "El Ni\u00f1o commodity monitor",
       "date": "2026-11-11",
       "format_status": "current",
