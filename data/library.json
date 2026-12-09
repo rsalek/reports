@@ -209,6 +209,26 @@
   ],
   "reports": [
     {
+      "company": "El Ni\u00f1o commodity monitor",
+      "date": "2026-12-09",
+      "format_status": "current",
+      "phase": "Weekly commodity monitor",
+      "stance": "Watch / wait for physical proof",
+      "summary": "BOM confirmed the exceptional event near its peak, while record global cereal stocks and stronger palm and sugar offsets weakened the broad ETC case.",
+      "ticker": "ENSO",
+      "url": "docs/el-nino-commodity-monitor-2026-12-09.html"
+    },
+    {
+      "company": "El Ni\u00f1o commodity monitor",
+      "date": "2026-12-02",
+      "format_status": "current",
+      "phase": "Weekly commodity monitor",
+      "stance": "Watch / wait for physical proof",
+      "summary": "South African summer crop risk stayed elevated, but eased in the east and north-east while record maize and near-complete U.S. harvest buffers kept ETC cases below action.",
+      "ticker": "ENSO",
+      "url": "docs/el-nino-commodity-monitor-2026-12-02.html"
+    },
+    {
       "company": "Grab Holdings Limited",
       "date": "2026-12-01",
       "format_status": "current",
@@ -218,6 +238,26 @@
       "ticker": "GRAB",
       "url": "docs/grab-q3-2026-operating-update.html",
       "valuation": "Valuation not established"
+    },
+    {
+      "company": "El Ni\u00f1o commodity monitor",
+      "date": "2026-11-25",
+      "format_status": "current",
+      "phase": "Weekly commodity monitor",
+      "stance": "Watch / wait for physical proof",
+      "summary": "FAO tightened the sugar and forward palm view, while fading IOD support, record palm stocks and stronger grain buffers blocked a broad shortage call.",
+      "ticker": "ENSO",
+      "url": "docs/el-nino-commodity-monitor-2026-11-25.html"
+    },
+    {
+      "company": "El Ni\u00f1o commodity monitor",
+      "date": "2026-11-18",
+      "format_status": "current",
+      "phase": "Weekly commodity monitor",
+      "stance": "Watch / wait for physical proof",
+      "summary": "NOAA strengthened persistence while the historic-strength tail eased; improving U.S. harvest and global cereal buffers kept all ETC stances at watch or wait.",
+      "ticker": "ENSO",
+      "url": "docs/el-nino-commodity-monitor-2026-11-18.html"
     },
     {
       "company": "El Ni\u00f1o commodity monitor",

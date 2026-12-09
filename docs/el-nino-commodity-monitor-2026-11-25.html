@@ -1,0 +1,197 @@
+<!doctype html>
+<html lang="en" data-bv-report="monitor">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="icon" href="data:,">
+  <title>El Niño Commodity Monitor | 25 November 2026</title>
+  <style>
+    :root{--ink:#13221c;--muted:#5e6f67;--paper:#f5f2e9;--card:#fffdf8;--line:#d8d5ca;--green:#1f6b50;--green2:#dbece3;--amber:#a95f14;--amber2:#f7e5cd;--red:#9f3d32;--red2:#f3dedb;--blue:#285f78;--blue2:#dceaf0;--shadow:0 12px 34px rgba(26,45,36,.08)}
+    *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:linear-gradient(180deg,#ece8dc 0,#f7f5ee 340px);color:var(--ink);font:15.5px/1.55 Inter,ui-sans-serif,system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}a{color:#0c5d55;text-decoration-thickness:1px;text-underline-offset:2px}.page{max-width:1200px;margin:auto;padding:30px 22px 56px}.hero{background:linear-gradient(135deg,#153d31,#215d49 62%,#89703b);color:#fff;border-radius:24px;padding:34px 36px;box-shadow:var(--shadow);position:relative;overflow:hidden}.hero:after{content:"";position:absolute;right:-90px;top:-110px;width:360px;height:360px;border:1px solid rgba(255,255,255,.18);border-radius:50%;box-shadow:0 0 0 38px rgba(255,255,255,.035),0 0 0 76px rgba(255,255,255,.025)}.kicker,.eyebrow{text-transform:uppercase;letter-spacing:.15em;font-weight:800;font-size:.72rem}.hero .kicker{color:#c9e4d7}.hero h1{font:700 clamp(2.15rem,5vw,4.25rem)/1.02 Georgia,serif;margin:.35rem 0 1rem;max-width:930px}.hero .lede{max-width:980px;font-size:1.08rem;color:#edf5f1}.hero .call{margin-top:18px;padding:16px 18px;border:1px solid rgba(255,255,255,.25);border-radius:14px;background:rgba(255,255,255,.09);max-width:1000px}.meta{display:flex;gap:18px;flex-wrap:wrap;margin-top:18px;color:#dcebe4;font-size:.86rem}.metrics{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin:16px 0}.metric{background:var(--card);border:1px solid var(--line);border-radius:15px;padding:16px;box-shadow:var(--shadow)}.metric .label{font-size:.72rem;text-transform:uppercase;letter-spacing:.1em;color:var(--muted);font-weight:800}.metric .value{font:700 1.65rem/1.15 Georgia,serif;margin:.24rem 0}.metric .detail{font-size:.84rem;color:var(--muted)}section{background:rgba(255,253,248,.93);border:1px solid var(--line);border-radius:18px;padding:24px;margin-top:16px;box-shadow:0 5px 22px rgba(38,45,39,.045)}h2{font:700 clamp(1.45rem,2.8vw,2.15rem)/1.1 Georgia,serif;margin:.25rem 0 .75rem}h3{font:700 1.03rem/1.25 Georgia,serif;margin:.15rem 0 .45rem}.eyebrow{color:var(--green)}.lede{font-size:1.02rem;color:#344a40}.chain,.calendar-grid,.notes,.prob-grid,.split{display:grid;gap:12px}.chain{grid-template-columns:repeat(4,1fr)}.step,.calendar-card,.note,.prob-card{border:1px solid var(--line);background:#faf8f1;border-radius:13px;padding:15px}.step b{display:block;color:var(--green);margin-bottom:5px}.step span,.fine{color:var(--muted);font-size:.86rem}.table-wrap{overflow-x:auto;border:1px solid var(--line);border-radius:13px;background:#fff}table{width:100%;border-collapse:collapse;min-width:1040px;font-size:.89rem}th,td{padding:12px 11px;text-align:left;vertical-align:top;border-bottom:1px solid #e6e3db}th{background:#1b493a;color:#fff;font-size:.73rem;text-transform:uppercase;letter-spacing:.055em}tr:last-child td{border-bottom:0}.name{font-weight:800}.tag{display:inline-block;border-radius:999px;background:var(--blue2);color:var(--blue);font-size:.66rem;line-height:1;padding:5px 7px;text-transform:uppercase;letter-spacing:.08em;font-weight:800;margin:0 4px 4px 0}.status{display:inline-block;border-radius:999px;padding:5px 8px;font-size:.72rem;font-weight:800}.green{background:var(--green2);color:var(--green)}.amber{background:var(--amber2);color:#86500f}.red{background:var(--red2);color:var(--red)}.calendar-grid{grid-template-columns:repeat(3,1fr)}.calendar-card p,.note p,.prob-card p{margin:0;color:#3d5047}.split{grid-template-columns:1.15fr .85fr}.notes{grid-template-columns:repeat(3,1fr)}.prob-grid{grid-template-columns:repeat(4,1fr)}.prob-card .prob{font:700 2rem Georgia,serif;color:var(--green)}.prob-card .rank{font-size:.7rem;text-transform:uppercase;letter-spacing:.1em;color:var(--muted);font-weight:800}.stance{margin-top:13px;border-left:5px solid var(--green);background:#edf4ef;padding:15px 17px;border-radius:9px}.release-list{display:grid;gap:8px}.release{display:grid;grid-template-columns:230px 1fr;gap:14px;border-bottom:1px solid var(--line);padding:9px 0}.release:last-child{border-bottom:0}.source-list{display:grid;grid-template-columns:repeat(2,1fr);gap:9px}.source-item{border-left:3px solid #a6bdb3;padding:7px 10px;background:#faf8f2}.source-item p{margin:2px 0 0;color:var(--muted);font-size:.83rem}.quality{background:#f6ead8;border:1px solid #e5c89e;border-radius:12px;padding:15px}.foot{font-size:.85rem;color:var(--muted)}ol,ul{padding-left:1.25rem}li+li{margin-top:.45rem}
+    @media(max-width:850px){.metrics,.chain,.calendar-grid,.notes,.prob-grid,.split,.source-list{grid-template-columns:1fr 1fr}.hero{padding:28px 24px}.release{grid-template-columns:1fr}}
+    @media(max-width:620px){.page{padding:14px 10px 34px}.hero{border-radius:17px;padding:24px 18px}.metrics,.chain,.calendar-grid,.notes,.prob-grid,.split,.source-list{grid-template-columns:1fr}section{padding:18px 15px;border-radius:14px}.table-wrap{overflow:visible;border:0;background:transparent}table{min-width:0}thead{display:none}tbody,tr,td{display:block;width:100%}tr{background:#fff;border:1px solid var(--line);border-radius:12px;margin:0 0 12px;padding:9px}td{border:0;padding:7px 8px}td:before{content:attr(data-label);display:block;font-size:.65rem;text-transform:uppercase;letter-spacing:.08em;color:var(--muted);font-weight:800;margin-bottom:2px}.meta{gap:8px 14px}.hero h1{font-size:2.25rem}}
+  </style>
+  <link rel="stylesheet" href="../assets/report.css">
+</head>
+<body>
+<main class="page">
+  <nav class="bv-report-back" aria-label="BiotechVision"><a href="/">BiotechVision</a><a href="../">Reports library</a></nav>
+  <header class="hero">
+    <div class="kicker">Weekly El Niño commodity monitor | 25 November 2026</div>
+    <h1>Sugar and forward palm risk tightened; the broad shortage case did not.</h1>
+    <p class="lede">CCSR/IRI now puts the El Niño peak near +3.5°C in November to January and gives the phase a 100% probability through March to May 2027. BOM observed modest weekly cooling and a fading positive IOD, while BMKG showed mixed Indonesian rain rather than blanket palm-belt drought. The material physical change came from FAO. It forecasts 2026/27 sugar output below use and palm-oil output down under El Niño, but record Malaysian palm stocks, stronger global grain buffers and 94% U.S. corn harvest still block a broad commodity call.</p>
+    <div class="call"><strong>Current stance.</strong> <span class="status green">watchlist / wait for physical proof</span> unchanged. The sugar watch strengthens, and longer-dated palm risk rises, but realised crop-loss confidence remains low. Scenario weights stay 55% selective stress without broad tightening, 30% hazard without investable loss, 10% regional palm, robusta or white-maize tightening and 5% synchronized broad shortage.</div>
+    <div class="meta"><span>Compared with 18 Nov 2026 monitor</span><span>Evidence cut-off: 25 Nov 2026, 14:38 GMT</span><span>Public-safe; no private portfolio or account information</span></div>
+  </header>
+
+  <div class="metrics">
+    <div class="metric"><div class="label">CCSR/IRI El Niño probability</div><div class="value">100%</div><div class="detail">NDJ through MAM | issued 19 Nov</div></div>
+    <div class="metric"><div class="label">FAO sugar balance</div><div class="value">−0.8 Mt</div><div class="detail">179.2 Mt output vs 180.0 Mt use</div></div>
+    <div class="metric"><div class="label">Oils/fats stocks/use</div><div class="value">12.0%</div><div class="detail">2026/27 | down from 13.2%</div></div>
+    <div class="metric"><div class="label">U.S. corn harvested</div><div class="value">94%</div><div class="detail">22 Nov | 96% five-year average</div></div>
+  </div>
+
+  <section>
+    <div class="eyebrow">Recorded workflow</div>
+    <h2>Forecast → crop regions → physical balances → product fit</h2>
+    <div class="chain">
+      <div class="step"><b>1 | Forecast</b><span>Phase, probabilities, strength tail, onset, peak and decay are kept separate.</span></div>
+      <div class="step"><b>2 | Crop regions</b><span>Rain and heat are matched to crop calendars; a warning is not a yield loss.</span></div>
+      <div class="step"><b>3 | Physical balance</b><span>Production, stocks, exports, harvest and arrivals test whether risk has tightened supply.</span></div>
+      <div class="step"><b>4 | Product fit</b><span>Public catalogue visibility and futures mechanics are separated from suitability and the physical channel.</span></div>
+    </div>
+  </section>
+
+  <section>
+    <div class="eyebrow">Forecast status and market baseline</div>
+    <h2>The event is near its peak; the IOD amplifier is fading</h2>
+    <p class="lede"><span class="tag">Fact</span><a href="https://forecast.ccsr.columbia.edu/discussions/ccsriri-enso-forecast-issued-october-2026">CCSR/IRI, 19 November</a>, gives a 100% El Niño probability from November to January through March to May 2027. Its 26-model mean peaks near +3.5°C in November to January, then eases to +3.3°C in December to February and +2.9°C in January to March. Upper-ocean heat content has declined since mid-October, suggesting the subsurface reservoir may have passed its maximum. <a href="https://www.bom.gov.au/climate/enso/index.shtml?bookmark=tc&amp;index=nino34&amp;ninoIndex=nino3.4&amp;period=weekly">BOM, 24 November</a>, measured relative Niño3.4 at +2.67°C, down from the event's +2.88°C weekly high, and expects a December or January peak. BOM's IOD fell to +0.53°C and is forecast to return to neutral in early southern summer.</p>
+    <p class="stance"><span class="tag">Inference</span><strong>Peak and decay timing are unchanged, but one dry-weather amplifier is weakening.</strong> NOAA's 12 November probabilities remain the official CPC forecast. CCSR/IRI and BOM use different indices and model sets, so their strength values are not interchangeable. All three support persistence through the main crop windows, not synchronized crop loss.</p>
+  </section>
+
+  <section>
+    <div class="eyebrow">Compact change table</div>
+    <h2>What changed, what did not, and why</h2>
+    <div class="table-wrap">
+      <table>
+        <thead><tr><th>Signal</th><th>Previous view</th><th>Current evidence</th><th>Updated view</th><th>Confidence</th><th>Next catalyst / date</th></tr></thead>
+        <tbody>
+          <tr><td data-label="Signal"><span class="name">ENSO and IOD</span></td><td data-label="Previous">Strong to very strong event, late-2026 peak and spring-2027 decay; NOAA put historic-strength odds near 60%.</td><td data-label="Evidence"><span class="tag">Fact</span><a href="https://forecast.ccsr.columbia.edu/discussions/ccsriri-enso-forecast-issued-october-2026">CCSR/IRI, 19 Nov</a>, gives 100% El Niño probability through MAM and a +3.5°C model-mean peak in NDJ. <a href="https://www.bom.gov.au/climate/enso/index.shtml?bookmark=tc&amp;index=nino34&amp;ninoIndex=nino3.4&amp;period=weekly">BOM, 24 Nov</a>, observed relative Niño3.4 at +2.67°C, down from +2.88°C, and IOD at +0.53°C.</td><td data-label="Updated"><span class="status amber">Peak path unchanged; IOD amplifier fading</span><br><span class="tag">Inference</span>Confidence in persistence remains very high, but dry-region impacts are not uniform.</td><td data-label="Confidence">Very high on phase; medium on exact peak magnitude and local translation.</td><td data-label="Catalyst">NOAA 10 Dec; CCSR/IRI 19 Dec</td></tr>
+          <tr><td data-label="Signal"><span class="name">Indonesia and palm oil</span></td><td data-label="Previous">Uneven rain and a lagged 2027 yield watch; record 3.621 Mt Malaysian stocks blocked near-term scarcity.</td><td data-label="Evidence"><span class="tag">Fact</span><a href="https://www.bmkg.go.id/iklim/analisis-dinamika-atmosfer-dasarian-ii-november-2026">BMKG, 23 Nov</a>, measured 45.05% of Indonesia below normal rainfall, but rainy-season coverage rose to 18.2% and high-rain warnings included parts of Sumatra and Kalimantan. <a href="https://www.fao.org/markets-and-trade/do-not-touch/all-widgets/oilcrops--oils-and-meals---november-2026/en">FAO, 19 Nov</a>, forecasts global palm output down and oils/fats use of 279.8 Mt above 276.7 Mt output. No newer MPOB balance replaced record October stocks.</td><td data-label="Updated"><span class="status amber">Longer-dated balance risk strengthened; immediate shortage unchanged</span><br><span class="tag">Inference</span>FAO adds a forward physical signal, while observed Malaysian stocks and mixed rain still control the nearby view.</td><td data-label="Confidence">High on balances and rain; low on measured 2027 yield loss.</td><td data-label="Catalyst">BMKG Nov III; MPOB 10 Dec</td></tr>
+          <tr><td data-label="Signal"><span class="name">Coffee: robusta vs arabica</span></td><td data-label="Previous">Robusta scarcity weakened by record exports and 1.13m-bag London stocks; arabica stocks stayed low.</td><td data-label="Evidence"><span class="tag">Fact</span><a href="https://nchmf.gov.vn/KttvSiteE/vi-VN/1/ban-tin-du-bao-khi-hau-thoi-han-thang-tren-pham-vi-toan-quoc-thoi-ky-tu-21-11-20-12-2026-post55342.html">Vietnam NCHMF, 21 Nov</a>, forecasts temperatures 1 to 2°C above normal and rainfall 10% to 40% below normal across most non-northern regions through 20 Dec, with a larger eastern Central Highlands deficit. No newer official trade, arrival or certified-stock balance superseded the <a href="https://ico.org/documents/cy2026-27/cmr-1026-e.pdf">ICO October report</a>.</td><td data-label="Updated"><span class="status amber">Weather watch stronger; physical balance unchanged</span><br><span class="tag">Inference</span>COFF and AIGS remain arabica exposure and do not express this robusta risk cleanly.</td><td data-label="Confidence">Medium on weather; high on product mismatch; low on measured loss.</td><td data-label="Catalyst">Vietnam arrivals/exports; ICO Nov CMR</td></tr>
+          <tr><td data-label="Signal"><span class="name">Sugar</span></td><td data-label="Previous">U.S. balance tightened, but India and Thailand lacked global balance confirmation.</td><td data-label="Evidence"><span class="tag">Fact</span><a href="https://www.fao.org/markets-and-trade/do-not-touch/all-widgets/sugar/en">FAO Food Outlook, 19 Nov</a>, forecasts 2026/27 output at 179.2 Mt versus 180.0 Mt use. Ending stocks fall to 125.1 Mt and stocks/use to 69.5% from 70.7%. Thailand's lower output partly reflects El Niño dryness; India rises despite weak rain because ethanol-feedstock limits free cane for sugar.</td><td data-label="Updated"><span class="status red">Global case strengthened, but remains a small shortfall</span><br><span class="tag">Inference</span>The evidence advances SUGA from an unconfirmed climate screen to a stronger watch, not an allocation call.</td><td data-label="Confidence">Medium-high on balance; medium on climate attribution.</td><td data-label="Catalyst">India/Thailand crush; WASDE 10 Dec</td></tr>
+          <tr><td data-label="Signal"><span class="name">Southern African maize</span></td><td data-label="Previous">Forward white-maize risk strengthened; record current crop and opening stocks remained a buffer.</td><td data-label="Evidence"><span class="tag">Fact</span>No new CEC balance was published by the cutoff. The 17.691 Mt current commercial crop, the intended 18.18% white-maize area cut and USDA's 15.0 Mt forward forecast remain the controlling facts.</td><td data-label="Updated"><span class="status amber">Unchanged; regional and forward-looking</span><br><span class="tag">Inference</span>South African white-maize basis remains the channel, not global corn futures.</td><td data-label="Confidence">High on buffers and intentions; low on realised area and yield.</td><td data-label="Catalyst">CEC 26 Nov; preliminary area 27 Jan</td></tr>
+          <tr><td data-label="Signal"><span class="name">Cocoa</span></td><td data-label="Previous">Weather-sensitive watch; no current-season public ICCO balance.</td><td data-label="Evidence"><span class="tag">Fact</span><a href="https://www.icco.org/icco-documentation/quarterly-bulletin-of-cocoa-statistics/">ICCO's bulletin page</a> still provides no public November current-season production, grindings or stocks estimate.</td><td data-label="Updated"><span class="status amber">Unchanged / evidence-limited</span></td><td data-label="Confidence">High on the evidence gap; low on current-season balance.</td><td data-label="Catalyst">West African arrivals; ICCO bulletin</td></tr>
+          <tr><td data-label="Signal"><span class="name">Global corn and broad grains</span></td><td data-label="Previous">Harvest risk eased, while cereal and South American maize stocks resisted synchronized scarcity.</td><td data-label="Evidence"><span class="tag">Fact</span><a href="https://esmis.nal.usda.gov/sites/default/release-files/796158/prog4726.pdf">USDA NASS, 23 Nov</a>, put corn harvest at 94% versus 96% average and winter wheat at 54% good/excellent. <a href="https://www.amis-outlook.org/market-monitor">AMIS November</a> says global markets remain relatively well supplied; higher maize production and use plus larger Argentina and Ukraine carryovers support a stock rebound. FAO expects record wheat stocks and eight-year-high coarse-grain stocks.</td><td data-label="Updated"><span class="status green">Broad-grain shortage case weakened further</span><br><span class="tag">Inference</span>Rice and regional white maize still merit monitoring, but CORN/AIGG remain poor expressions of those risks.</td><td data-label="Confidence">High on official balances and harvest; medium on 2027 regional paths.</td><td data-label="Catalyst">FAO/AMIS 4 Dec; WASDE 10 Dec</td></tr>
+          <tr><td data-label="Signal"><span class="name">UK product access</span></td><td data-label="Previous">Public pages for eight ETC lines; no clean direct robusta or palm route.</td><td data-label="Evidence"><span class="tag">Fact</span>Public Trading 212 Invest pages for AGAP, AIGA, AIGS, COFF, SUGA, COCO, CORN and AIGG resolved on 25 Nov with the expected LSE symbols and ISINs. Bounded public searches found no direct robusta or palm-oil match.</td><td data-label="Updated"><span class="status amber">Visibility refreshed; sugar fit improved</span><br><span class="tag">Inference</span>Public pages do not prove account eligibility, ticket acceptance, spread, liquidity or suitability.</td><td data-label="Confidence">High on visibility and mechanics; low on executable access.</td><td data-label="Catalyst">Verify KID, curve, spread and account access before action</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <section>
+    <div class="eyebrow">Affected regions and crop calendars</div>
+    <h2>Weather risk only matters when it meets a vulnerable crop window</h2>
+    <div class="calendar-grid">
+      <article class="calendar-card"><h3>Indonesia and Malaysia | palm oil</h3><p>Current rain is mixed and October Malaysian supply was ample. Drought effects can reach fresh-fruit-bunch yields with a lag, so the 2027 yield path matters more than nearby stocks. FAO's output decline is a forecast, not a measured plantation loss.</p></article>
+      <article class="calendar-card"><h3>Vietnam Central Highlands | robusta</h3><p>The main harvest runs through late 2026 into early 2027. Hotter and drier weather can disrupt fruit filling and next-cycle soil moisture, but dry harvest weather is not itself proof of lower output. Arrivals and exports must confirm the channel.</p></article>
+      <article class="calendar-card"><h3>Thailand and India | sugar cane</h3><p>The 2026/27 crushing season is beginning. FAO now embeds lower Thai output linked partly to El Niño dryness, while India's policy-driven cane availability offsets its weather risk. Crush, recovery and export data are the next physical checks.</p></article>
+      <article class="calendar-card"><h3>South Africa | white maize</h3><p>October to December planting overlaps the dry seasonal signal. The current crop and stocks are a buffer, while intended white-maize area is lower. The 26 November CEC release is the next checkpoint, but January area data will better test actual planting.</p></article>
+      <article class="calendar-card"><h3>West Africa | cocoa</h3><p>The main crop arrives from roughly October through March. Rain, heat and harmattan conditions matter, but no public ICCO current-season balance or verified arrivals series changed the view this week.</p></article>
+      <article class="calendar-card"><h3>Global grains | mixed calendars</h3><p>The U.S. corn harvest is 94% complete. Southern Hemisphere maize planting and global rice risks now matter more than U.S. harvest execution. Record wheat stocks and eight-year-high coarse-grain stocks remain the broad offset.</p></article>
+    </div>
+  </section>
+
+  <section id="product-implications">
+    <div class="eyebrow">ETF/ETC recommendation implications</div>
+    <h2>Sugar improves to a stronger watch; the other routes remain mismatched or diluted</h2>
+    <p class="lede">These WisdomTree products are exchange-traded commodities or broader exchange-traded products, not equity ETFs. Public Trading 212 pages resolved on 25 November, but this establishes catalogue visibility only. A climate signal alone does not establish an investment case.</p>
+    <div class="calendar-grid">
+      <article class="calendar-card"><h3><a href="https://www.trading212.com/trading-instruments/invest/AGAP.GB">AGAP</a> / <a href="https://www.trading212.com/trading-instruments/invest/AIGA.GB">AIGA</a> agriculture ETC</h3><p><strong>Watch; strengthened slightly; medium confidence.</strong> FAO's sugar and oils balances help, but the <a href="https://www.wisdomtree.com/gb/products/commodities/wisdomtree-agriculture">issuer basket</a> had only 10.10% Sugar No. 11 and 7.70% Coffee C on 20 November, with no direct palm contract. Stronger grain buffers dilute the case. AGAP is the GBP line and AIGA the USD line for the same USD-base ETC, so the GBP line does not remove currency exposure.</p></article>
+      <article class="calendar-card"><h3><a href="https://www.trading212.com/trading-instruments/invest/AIGS.GB">AIGS</a> softs ETC</h3><p><strong>Watch; strengthened modestly; medium confidence.</strong> The <a href="https://www.wisdomtree.com/gb/products/commodities/wisdomtree-softs">issuer basket</a> held 36.23% Sugar No. 11 on 19 November, but Coffee C arabica was 28.18% and cocoa 16.36%. Sugar now has a shortfall forecast, while cocoa remains evidence-limited and the coffee component does not express Vietnamese robusta risk.</p></article>
+      <article class="calendar-card"><h3><a href="https://www.trading212.com/trading-instruments/invest/COFF.GB">COFF</a> coffee ETC</h3><p><strong>Avoid as a robusta proxy; watch for an independent arabica case.</strong> The exposure mismatch is clear. Low U.S. arabica certified stocks matter, but the monitored Southeast Asian risk is robusta. Require Brazil crop evidence, arabica exports and persistent certified-stock tightening.</p></article>
+      <article class="calendar-card"><h3><a href="https://www.trading212.com/trading-instruments/invest/SUGA.GB">SUGA</a> sugar ETC</h3><p><strong>Stronger watch; case strengthened; medium-high confidence.</strong> FAO now forecasts a 0.8 Mt production shortfall and lower stocks, with Thai El Niño dryness part of the cause. Large global stocks and India's offset stop short of a consider stance. Require crush, recovery and export confirmation. Futures roll and USD/GBP moves remain material.</p></article>
+      <article class="calendar-card"><h3><a href="https://www.trading212.com/trading-instruments/invest/COCO.GB">COCO</a> cocoa ETC</h3><p><strong>Wait; insufficient evidence; low confidence.</strong> A current-season ICCO balance and West African arrivals are still missing. Reconsider if arrivals, quality, stocks and grindings establish a sustained deficit. Improving arrivals or weaker grindings would weaken the case.</p></article>
+      <article class="calendar-card"><h3><a href="https://www.trading212.com/trading-instruments/invest/CORN.GB">CORN</a> / <a href="https://www.trading212.com/trading-instruments/invest/AIGG.GB">AIGG</a> grain ETCs</h3><p><strong>Wait; broad case weakened; medium-high confidence.</strong> Neither product maps South African white-maize basis. FAO's global buffers and improving U.S. harvest offset the regional hazard. Reconsider after repeated global stock reductions or confirmed exporter shortfalls.</p></article>
+    </div>
+    <div class="stance"><strong>Implementation limits.</strong> No direct UK-listed palm-oil or robusta route was identified in the bounded search; do not force a proxy. The <a href="https://dataspanapi.wisdomtree.com/pdr/documents/FACTSHEET/CSL/EU/EN-GB/JE00BN7KB557">issuer factsheet</a> describes a fully collateralised, swap-backed ETC debt security with a 0.49% management fee, not a UCITS equity fund. A GBP trading line does not eliminate underlying currency exposure. Single-commodity ETCs concentrate futures and curve risk; baskets dilute the physical signal. Before any purchase, verify the exact ISIN, KID, account eligibility, current spread, liquidity, futures curve, collateral and counterparty structure. No current valuation, executable-price or allocation analysis supports an entry.</div>
+  </section>
+
+  <section>
+    <div class="eyebrow">Probability-weighted thesis</div>
+    <h2>Scenario weights remain unchanged through June 2027</h2>
+    <p class="lede"><span class="tag">Analyst inference</span>These mutually exclusive weights sum to 100%. They are not official climate probabilities, return forecasts or allocation advice.</p>
+    <div class="prob-grid">
+      <article class="prob-card"><div class="rank">1 | Base case</div><div class="prob">55%</div><h3>Selective tightening, no broad shortage</h3><p>Sugar and oils tighten, but stocks, alternate origins and demand or export adjustments prevent synchronized scarcity.</p></article>
+      <article class="prob-card"><div class="rank">2 | Offset case</div><div class="prob">30%</div><h3>Hazard without investable loss</h3><p>The event is exceptional, but local rain, buffers, timing or product mismatch block a usable physical thesis.</p></article>
+      <article class="prob-card"><div class="rank">3 | Regional tightening</div><div class="prob">10%</div><h3>Palm, robusta or white maize later confirm</h3><p>Lagged crop loss or lower realised maize planting eventually overcomes current production and stock buffers in one channel.</p></article>
+      <article class="prob-card"><div class="rank">4 | Tail case</div><div class="prob">5%</div><h3>Broad synchronized shortage</h3><p>Several official balances tighten together enough to validate broad agriculture exposure.</p></article>
+    </div>
+    <div class="stance"><strong>No probability change from 18 November.</strong> FAO adds real forward tightening in sugar and oils, but U.S. harvest progress, record wheat stocks, eight-year-high coarse-grain stocks and record Malaysian palm stocks preserve the broad offsets. The base case now contains more selective tightening without implying a synchronized shortage.</div>
+  </section>
+
+  <section>
+    <div class="split">
+      <div>
+        <div class="eyebrow">Highest-value developments</div>
+        <h2>This week</h2>
+        <ol>
+          <li><strong>FAO supplied the first clear cross-commodity physical change.</strong> Sugar output is forecast 0.8 Mt below use, while oils and fats use exceeds output and palm production is forecast down under El Niño.</li>
+          <li><strong>The positive IOD is fading.</strong> BOM and BMKG both show lower IOD readings, reducing one dry-weather amplifier without changing the strong El Niño path.</li>
+          <li><strong>Indonesia remains mixed rather than uniformly dry.</strong> Below-normal rain covered 45.05% of the country, yet rainy-season coverage rose and high-rain warnings included parts of the main palm regions.</li>
+          <li><strong>Vietnam's robusta weather watch strengthened.</strong> The 21 November outlook extends above-normal heat and below-normal rain through 20 December, but no arrival or export loss has followed.</li>
+          <li><strong>Broad-grain offsets strengthened.</strong> U.S. corn harvest reached 94%; AMIS expects global maize stocks to rebound; FAO sees record wheat and eight-year-high coarse-grain stocks.</li>
+        </ol>
+      </div>
+      <div>
+        <div class="eyebrow">No manufactured novelty</div>
+        <h2>Still unchanged</h2>
+        <p class="quality">No measured palm or robusta crop loss, no new South African planting result and no public current-season ICCO cocoa balance appeared. Record Malaysian palm stocks and robusta export buffers remain controlling near-term offsets. Overall product availability, scenario weights and the broad watchlist / wait posture are unchanged; sugar's relative fit improved to a stronger watch.</p>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="eyebrow">Next release windows</div>
+    <h2>Dates that can move the view</h2>
+    <div class="release-list">
+      <div class="release"><b>26 Nov | South Africa CEC</b><span>Final 2026 summer-crop estimate and fourth winter-cereal forecast; planting weather remains the forward hinge.</span></div>
+      <div class="release"><b>30 Nov | USDA NASS</b><span>Expected final weekly Crop Progress report; confirm corn completion and winter-wheat condition.</span></div>
+      <div class="release"><b>4 Dec | FAO / AMIS</b><span>Next scheduled Market Monitor and cereal balance update.</span></div>
+      <div class="release"><b>10 Dec | MPOB / WASDE / NOAA</b><span>November Malaysian palm balance, December world balances and ENSO diagnostic.</span></div>
+      <div class="release"><b>19 Dec | CCSR/IRI</b><span>Objective ENSO and IOD model update; test whether peak and decay timing changes.</span></div>
+      <div class="release"><b>December | ICO / ICCO</b><span>November Coffee Market Report and cocoa bulletin; exact public dates remain unverified.</span></div>
+    </div>
+  </section>
+
+  <section>
+    <div class="eyebrow">Decision gates</div>
+    <h2>Strengthen, weaken, invalidate</h2>
+    <div class="notes">
+      <article class="note"><h3>Strengthen</h3><p>FAO's palm decline appears in MPOB output and multi-month stock draws; Thai and Indian crush or recovery underperform; Vietnam weather is followed by weaker robusta arrivals, exports or crop estimates; cocoa arrivals disappoint; realised South African white-maize planting approaches the 18.18% intended cut with poor establishment; or FAO and USDA balances tighten together.</p></article>
+      <article class="note"><h3>Weaken</h3><p>Indonesian rain recovery broadens; MPOB stocks stay above 3 Mt; Thailand and India offset FAO's sugar shortfall; London robusta stocks remain near or above 1m bags; South African planting beats intentions with adequate rain; global cereal stocks remain near current forecasts; or cocoa arrivals improve.</p></article>
+      <article class="note"><h3>Invalidate</h3><p>A strong El Niño passes without adverse target-region crop anomalies; official balances continue improving into early 2027; price moves are explained by policy, logistics, FX, energy or positioning rather than crop loss; or no UK-accessible instrument matches the confirmed physical channel.</p></article>
+    </div>
+  </section>
+
+  <section>
+    <div class="eyebrow">Source and freshness</div>
+    <h2>What is current, retained and uncertain</h2>
+    <div class="notes">
+      <article class="note"><h3>Current through cutoff</h3><p>Public Trading 212 pages checked 25 Nov; BOM 24 Nov; BMKG and USDA Crop Progress 23 Nov; Vietnam NCHMF 21 Nov; CCSR/IRI and FAO Food Outlook 19 Nov. Exact cutoff: 25 Nov 2026, 14:38 GMT.</p></article>
+      <article class="note"><h3>Retained dated evidence</h3><p>NOAA 12 Nov; MPOB and WASDE 10 Nov; ICO October CMR released in November; South Africa CEC 27 Oct; ICCO 31 Aug. Retained facts are dated and not presented as new.</p></article>
+      <article class="note"><h3>Material limits</h3><p>No measured plantation yield loss, Vietnam arrival series, realised South African 2027 planting or public current-season ICCO balance was available. FAO palm and sugar estimates are forecasts. Public instrument pages do not establish account eligibility, spread, liquidity or suitability.</p></article>
+    </div>
+  </section>
+
+  <section>
+    <div class="eyebrow">Primary and authoritative sources</div>
+    <h2>Short source list</h2>
+    <div class="source-list">
+      <div class="source-item"><a href="https://forecast.ccsr.columbia.edu/discussions/ccsriri-enso-forecast-issued-october-2026">CCSR/IRI | November ENSO forecast</a><p>19 Nov 2026 | Current state, 26-model peak, persistence and decay probabilities.</p></div>
+      <div class="source-item"><a href="https://www.bom.gov.au/climate/enso/index.shtml?bookmark=tc&amp;index=nino34&amp;ninoIndex=nino3.4&amp;period=weekly">BOM | Southern Hemisphere Monitoring</a><p>24 Nov 2026 | Relative Niño3.4, atmospheric coupling, IOD and model timing.</p></div>
+      <div class="source-item"><a href="https://www.bmkg.go.id/iklim/analisis-dinamika-atmosfer-dasarian-ii-november-2026">BMKG | Dasarian II November analysis</a><p>23 Nov 2026 | ENSO, IOD, rainfall, rainy-season progress and warnings.</p></div>
+      <div class="source-item"><a href="https://nchmf.gov.vn/KttvSiteE/vi-VN/1/ban-tin-du-bao-khi-hau-thoi-han-thang-tren-pham-vi-toan-quoc-thoi-ky-tu-21-11-20-12-2026-post55342.html">Vietnam NCHMF | Monthly climate outlook</a><p>21 Nov 2026 | Temperature and rainfall outlook through 20 Dec.</p></div>
+      <div class="source-item"><a href="https://www.fao.org/markets-and-trade/do-not-touch/all-widgets/sugar/en">FAO Food Outlook | Sugar</a><p>19 Nov 2026 | Production, use, stocks and Thailand/India drivers.</p></div>
+      <div class="source-item"><a href="https://www.fao.org/markets-and-trade/do-not-touch/all-widgets/oilcrops--oils-and-meals---november-2026/en">FAO Food Outlook | Oilcrops, oils and meals</a><p>19 Nov 2026 | Palm output forecast and oils/fats balance.</p></div>
+      <div class="source-item"><a href="https://www.amis-outlook.org/market-monitor">AMIS | November Market Monitor</a><p>November 2026 | Grain supply, maize carryovers and El Niño risk.</p></div>
+      <div class="source-item"><a href="https://esmis.nal.usda.gov/sites/default/release-files/796158/prog4726.pdf">USDA NASS | Crop Progress</a><p>23 Nov 2026 | Corn harvest and winter-wheat condition.</p></div>
+      <div class="source-item"><a href="https://cpc.ncep.noaa.gov/products/analysis_monitoring/enso_advisory/ensodisc.html">NOAA CPC | ENSO Diagnostic Discussion</a><p>12 Nov 2026 | Retained official CPC state, probabilities and historic-strength tail.</p></div>
+      <div class="source-item"><a href="https://bepi.mpob.gov.my/stat/web_report1.php?val=202684">MPOB | Malaysian palm industry summary</a><p>10 Nov 2026 | Retained October production, exports and record stocks.</p></div>
+      <div class="source-item"><a href="https://ico.org/documents/cy2026-27/cmr-1026-e.pdf">ICO | October Coffee Market Report</a><p>November 2026 release | Retained robusta/arabica prices, exports and stocks.</p></div>
+      <div class="source-item"><a href="https://www.icco.org/icco-documentation/quarterly-bulletin-of-cocoa-statistics/">ICCO | Quarterly Bulletin page</a><p>Checked 25 Nov 2026 | No public current-season balance verified.</p></div>
+      <div class="source-item"><a href="https://www.sagis.org.za/crop-estimates-committee-2/">South Africa CEC | Crop estimates</a><p>27 Oct 2026 | Retained planting intentions and current-crop buffer.</p></div>
+      <div class="source-item"><a href="https://www.trading212.com/trading-instruments/invest">Trading 212 | Public Invest instrument catalogue</a><p>Checked 25 Nov 2026 | Public visibility only; not proof of executable access.</p></div>
+      <div class="source-item"><a href="https://www.wisdomtree.eu/-/media/eu-media-files/other-documents/product-list/etf-product-list.pdf">WisdomTree | Product list and identifiers</a><p>Issuer source | LSE listings, ISINs and product classification.</p></div>
+      <div class="source-item"><a href="https://www.wisdomtree.com/gb/products/commodities/wisdomtree-agriculture">WisdomTree | Agriculture ETC</a><p>Checked 25 Nov 2026 | Basket weights, currency lines, fee and structure.</p></div>
+      <div class="source-item"><a href="https://www.wisdomtree.com/gb/products/commodities/wisdomtree-softs">WisdomTree | Softs ETC</a><p>Checked 25 Nov 2026 | Sugar, Coffee C, cotton and cocoa weights.</p></div>
+      <div class="source-item"><a href="https://dataspanapi.wisdomtree.com/pdr/documents/FACTSHEET/CSL/EU/EN-GB/JE00BN7KB557">WisdomTree | Coffee ETC factsheet</a><p>30 Sep 2026 | Coffee C exposure, swap structure, collateral, fee and risk factors.</p></div>
+    </div>
+  </section>
+
+  <section class="foot">
+    <p><strong>Scope.</strong> Weekly evidence monitor with conditional ETF/ETC recommendation implications. Entry prices and allocation sizes are not assessed. Source facts are separated from inference; physical sensitivity is separated from instrument exposure. Catalogue presence is not proof of orderability or suitability. Search snippets and vendor commentary were used only as discovery leads unless corroborated by an official or primary source.</p>
+  </section>
+</main>
+</body>
+</html>
