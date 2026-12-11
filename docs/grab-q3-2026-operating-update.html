@@ -22,9 +22,30 @@
     @media(max-width:560px){.page{padding-inline:14px}th,td{padding:8px}.lede{font-size:1.08rem}}
     @media print{.page{padding:0}.hero{background:white;color:black;padding:0}.meta{color:#444}.table-wrap{overflow:visible}tr{break-inside:avoid}}
   </style>
+  <link rel="stylesheet" href="/assets/navigation.css">
+  <script src="/assets/navigation.js" defer></script>
   <link rel="stylesheet" href="../assets/report.css">
 </head>
 <body>
+  <!-- bv-navigation:start -->
+  <header class="bv-header">
+    <div class="bv-header-inner">
+      <a class="bv-wordmark" href="/">Biotech<span>Vision</span></a>
+      <button type="button" class="bv-menu" aria-controls="bv-primary" aria-expanded="false" hidden>Menu</button>
+      <nav class="bv-primary" id="bv-primary" aria-label="Primary">
+        <a href="/">Home</a>
+        <a href="/about.html">About</a>
+        <a href="/services.html">Services</a>
+        <a href="/reports/" aria-current="location">Reports</a>
+        <a href="/research/">Research</a>
+        <a href="/token-cost-pulse/">Token Cost Pulse</a>
+        <a href="/omics-pulse/">Omics Pulse</a>
+        <a href="/contact.html">Contact</a>
+      </nav>
+    </div>
+  </header>
+  <nav class="bv-breadcrumb" aria-label="Breadcrumb"><ol><li><a href="/">Home</a></li><li><a href="/reports/">Reports</a></li><li aria-current="page">Report</li></ol></nav>
+  <!-- bv-navigation:end -->
 <main class="page">
   <nav class="bv-report-back" aria-label="BiotechVision"><a href="/">BiotechVision</a><a href="../">Reports library</a></nav>
   <!-- Site builder supplies the shared library navigation. -->

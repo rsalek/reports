@@ -12,22 +12,29 @@
     <link rel="shortcut icon" href="/assets/brand/favicon.ico">
     <link rel="apple-touch-icon" href="/assets/brand/apple-touch-icon-180.png" sizes="180x180">
     <link rel="manifest" href="/assets/brand/site.webmanifest">
+  <link rel="stylesheet" href="/assets/navigation.css">
+  <script src="/assets/navigation.js" defer></script>
 </head>
 <body>
   <a class="skip" href="#content">Skip to reports</a>
-  <header class="library-nav">
-    <div class="library-frame nav-inner">
-      <a class="library-wordmark" href="/">Biotech<span>Vision</span></a>
-      <nav class="nav-links" aria-label="Reports library">
-        <a href="#reports">Reports</a>
-        <a href="#kpi">KPI monitors</a>
-        <a href="wiki/">Stock wiki</a>
-        <a href="help/">Analysis workflow</a>
-        <a href="/research/">Research library</a>
+  <header class="bv-header">
+    <div class="bv-header-inner">
+      <a class="bv-wordmark" href="/">Biotech<span>Vision</span></a>
+      <button type="button" class="bv-menu" aria-controls="bv-primary" aria-expanded="false" hidden>Menu</button>
+      <nav class="bv-primary" id="bv-primary" aria-label="Primary">
+        <a href="/">Home</a>
+        <a href="/about.html">About</a>
+        <a href="/services.html">Services</a>
+        <a href="/reports/" aria-current="page">Reports</a>
+        <a href="/research/">Research</a>
+        <a href="/token-cost-pulse/">Token Cost Pulse</a>
+        <a href="/omics-pulse/">Omics Pulse</a>
+        <a href="/contact.html">Contact</a>
       </nav>
     </div>
   </header>
   <main id="content" tabindex="-1">
+    <nav class="bv-breadcrumb" aria-label="Breadcrumb"><ol><li><a href="/">Home</a></li><li aria-current="page">Reports</li></ol></nav>
     <header class="library-intro">
       <div class="library-frame">
         <div>
@@ -43,6 +50,12 @@
       </div>
     </header>
     <div class="library-frame library-sections">
+      <nav class="nav-links" aria-label="Reports sections">
+        <a href="#reports">Company reports</a>
+        <a href="#kpi">KPI monitors</a>
+        <a href="wiki/">Stock wiki</a>
+        <a href="help/">Analysis workflow</a>
+      </nav>
     <section class="section" id="reports">
       <div class="section-head">
         <div>

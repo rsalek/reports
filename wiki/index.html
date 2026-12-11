@@ -17,9 +17,30 @@
     <link rel="shortcut icon" href="/assets/brand/favicon.ico">
     <link rel="apple-touch-icon" href="/assets/brand/apple-touch-icon-180.png" sizes="180x180">
     <link rel="manifest" href="/assets/brand/site.webmanifest">
+  <link rel="stylesheet" href="/assets/navigation.css">
+  <script src="/assets/navigation.js" defer></script>
 </head>
 <body>
   <a class="skip-link" href="#graphPanel">Skip to knowledge graph</a>
+  <!-- bv-navigation:start -->
+  <header class="bv-header">
+    <div class="bv-header-inner">
+      <a class="bv-wordmark" href="/">Biotech<span>Vision</span></a>
+      <button type="button" class="bv-menu" aria-controls="bv-primary" aria-expanded="false" hidden>Menu</button>
+      <nav class="bv-primary" id="bv-primary" aria-label="Primary">
+        <a href="/">Home</a>
+        <a href="/about.html">About</a>
+        <a href="/services.html">Services</a>
+        <a href="/reports/" aria-current="location">Reports</a>
+        <a href="/research/">Research</a>
+        <a href="/token-cost-pulse/">Token Cost Pulse</a>
+        <a href="/omics-pulse/">Omics Pulse</a>
+        <a href="/contact.html">Contact</a>
+      </nav>
+    </div>
+  </header>
+  <nav class="bv-breadcrumb" aria-label="Breadcrumb"><ol><li><a href="/">Home</a></li><li><a href="/reports/">Reports</a></li><li aria-current="page">Stock wiki</li></ol></nav>
+  <!-- bv-navigation:end -->
   <main class="app-shell">
     <aside class="sidebar" aria-label="Knowledge discovery controls">
       <header class="brand-block">

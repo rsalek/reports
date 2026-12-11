@@ -1,5 +1,6 @@
 import { existsSync, readFileSync, readdirSync, writeFileSync } from "node:fs";
 import { fileURLToPath } from "node:url";
+import { withNavigation } from "./navigation.mjs";
 
 const root = new URL("../", import.meta.url);
 
@@ -51,6 +52,15 @@ for (const [directory, getLayout] of Object.entries(directories)) {
         (match, link) => match.replace(link, `<div class="bv-home-cluster">${masthead}${link}</div>`));
     }
     if (!html.includes(stylesheet)) throw new Error(`Style missing from ${directory}/${file}`);
+    const labels = { docs: "Report", thesis: "Thesis", kpi: "KPI monitor", archive: "Archive" };
+    html = withNavigation(html, layout === "thesis" ? "Thesis" : labels[directory]);
     if (html !== original) writeFileSync(path, html);
   }
+}
+
+for (const [directory, label] of [["help", "Analysis workflow"], ["wiki", "Stock wiki"]]) {
+  const path = new URL(`${directory}/index.html`, root);
+  const original = readFileSync(path, "utf8");
+  const html = withNavigation(original, label);
+  if (html !== original) writeFileSync(path, html);
 }

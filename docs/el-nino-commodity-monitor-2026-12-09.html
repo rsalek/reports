@@ -11,9 +11,30 @@
     @media(max-width:850px){.metrics,.chain,.calendar-grid,.notes,.prob-grid,.split,.source-list{grid-template-columns:1fr 1fr}.hero{padding:28px 24px}.release{grid-template-columns:1fr}}
     @media(max-width:620px){.page{padding:14px 10px 34px}.hero{border-radius:17px;padding:24px 18px}.metrics,.chain,.calendar-grid,.notes,.prob-grid,.split,.source-list{grid-template-columns:minmax(0,1fr)}section{padding:18px 15px;border-radius:14px}.table-wrap{overflow:visible;border:0;background:transparent}table,tbody,tr,td{display:block;width:100%;max-width:100%;min-width:0}thead{display:none}tr{background:#fff;border:1px solid var(--line);border-radius:12px;margin:0 0 12px;padding:9px}td{border:0;padding:7px 8px;overflow-wrap:anywhere}td:before{content:attr(data-label);display:block;font-size:.65rem;text-transform:uppercase;letter-spacing:.08em;color:var(--muted);font-weight:800;margin-bottom:2px}.meta{gap:8px 14px}.hero h1{font-size:2.25rem}}
   </style>
+  <link rel="stylesheet" href="/assets/navigation.css">
+  <script src="/assets/navigation.js" defer></script>
   <link rel="stylesheet" href="../assets/report.css">
 </head>
 <body>
+  <!-- bv-navigation:start -->
+  <header class="bv-header">
+    <div class="bv-header-inner">
+      <a class="bv-wordmark" href="/">Biotech<span>Vision</span></a>
+      <button type="button" class="bv-menu" aria-controls="bv-primary" aria-expanded="false" hidden>Menu</button>
+      <nav class="bv-primary" id="bv-primary" aria-label="Primary">
+        <a href="/">Home</a>
+        <a href="/about.html">About</a>
+        <a href="/services.html">Services</a>
+        <a href="/reports/" aria-current="location">Reports</a>
+        <a href="/research/">Research</a>
+        <a href="/token-cost-pulse/">Token Cost Pulse</a>
+        <a href="/omics-pulse/">Omics Pulse</a>
+        <a href="/contact.html">Contact</a>
+      </nav>
+    </div>
+  </header>
+  <nav class="bv-breadcrumb" aria-label="Breadcrumb"><ol><li><a href="/">Home</a></li><li><a href="/reports/">Reports</a></li><li aria-current="page">Report</li></ol></nav>
+  <!-- bv-navigation:end -->
 <main class="page">
   <nav class="bv-report-back" aria-label="BiotechVision"><a href="/">BiotechVision</a><a href="../">Reports library</a></nav>
   <header class="hero">
