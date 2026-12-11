@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Analysis Workflow — Codex-Native Equity Research</title>
+  <title>Research methodology | BiotechVision</title>
   <meta name="description" content="Use the Codex-native equity analysis, private report, and public-safe KPI handoff workflows from source intake through validation.">
 <link rel="stylesheet" href="assets/styles.css">
     <style>
@@ -35,30 +35,18 @@
         <a href="/research/">Research</a>
         <a href="/token-cost-pulse/">Token Cost Pulse</a>
         <a href="/omics-pulse/">Omics Pulse</a>
+        <a href="/el-nino/">El Niño</a>
         <a href="/contact.html">Contact</a>
       </nav>
     </div>
   </header>
-  <nav class="bv-breadcrumb" aria-label="Breadcrumb"><ol><li><a href="/">Home</a></li><li><a href="/reports/">Reports</a></li><li aria-current="page">Analysis workflow</li></ol></nav>
+  <nav class="bv-breadcrumb" aria-label="Breadcrumb"><ol><li><a href="/">Home</a></li><li><a href="/reports/">Reports</a></li><li aria-current="page">Research methodology</li></ol></nav>
   <!-- bv-navigation:end -->
-
-  <header class="site-header">
-    <div class="header-inner">
-      <div class="bv-home-cluster"><a class="bv-home" href="/"><span class="bv-report-wordmark">Biotech<span>Vision</span></span></a><a class="brand" href="../">Reports Library</a></div>
-      <nav aria-label="Site navigation">
-        <a href="../">Reports</a>
-        <a href="../#kpi">KPI</a>
-        <a href="../wiki/">Wiki</a>
-        <a href="https://github.com/rsalek/reports">GitHub</a>
-      </nav>
-    </div>
-  </header>
 
   <main id="content" class="page-shell">
     <header class="page-intro">
-      <p class="breadcrumb"><a href="../">Reports Library</a> / Analysis workflow</p>
-      <h1>Analysis workflow</h1>
-      <p class="lede">Move from a grounded local source packet to a cited, resumable 14-step equity analysis, a private full report, and—when the run is v4—a public-safe KPI handoff. The workflow keeps raw sources unchanged and validates every derived artifact before it can be used.</p>
+      <h1>Research methodology</h1>
+      <p class="lede">We assess company filings, financial data and other sources in 14 steps. Each assessment links conclusions to evidence and identifies gaps. The technical guide below explains how to reproduce the analysis with Codex.</p>
       <div class="intro-actions">
         <a class="primary-action" href="#quick-start">Quick start</a>
         <a class="secondary-action" href="#prompt-sequence">Review the 14 steps</a>
@@ -124,7 +112,7 @@
               <pre><code>python3 -B -m app.source_intake &lt;TICKER&gt; scan
 
 Use $analyze-equity to analyze &lt;TICKER&gt;</code></pre>
-              <p>For a fresh run, provide portfolio context when relevant. Without it, the manifest records clearly labeled Watching defaults.</p>
+              <p>For a fresh run, provide portfolio context when relevant. Without it, the manifest records clearly labelled Watching defaults.</p>
             </li>
             <li>
               <strong>Let the workflow pass its gates.</strong> Codex reviews required visuals, locks canonical facts and core calculations, prepares v4 retrieval, and records cited support and counter-evidence for each step.
@@ -199,7 +187,7 @@ Use $kpi-handoff for &lt;TICKER&gt;</code></pre>
         </section>
 
         <section id="sources">
-          <h2>Recommended source packet</h2>
+          <h2>Recommended supporting documents</h2>
           <p>More evidence improves coverage, but the packet should stay current, relevant, and legally usable.</p>
           <div class="table-wrap">
             <table>
@@ -244,7 +232,7 @@ Use $kpi-handoff for &lt;TICKER&gt;</code></pre>
   --cost-currency USD \
   --current-allocation 3 \
   --target-allocation 5</code></pre>
-          <p>Allowed position states are <code>Watching</code> and <code>Holding</code>. A holding requires shares, average cost, three-letter cost currency, current allocation, and target allocation. Without supplied context, the manifest records clearly labeled Watching defaults.</p>
+          <p>Allowed position states are <code>Watching</code> and <code>Holding</code>. A holding requires shares, average cost, three-letter cost currency, current allocation, and target allocation. Without supplied context, the manifest records clearly labelled Watching defaults.</p>
 
           <h3>3. Review required visuals</h3>
           <pre><code>python3 -B -m app.phase0_analysis &lt;TICKER&gt; review
@@ -311,7 +299,7 @@ python3 -B -m app.phase0_analysis &lt;TICKER&gt; calculate decision</code></pre>
             <li><strong>Step 1 → Steps 5 and 7:</strong> use the detected business phase.</li>
             <li><strong>Step 7 → Steps 10 and 11:</strong> use one consistent valuation method, assumptions, and scenario inputs.</li>
             <li><strong>Steps 10 and 11 → Step 12:</strong> explicitly synthesize market-implied expectations and intrinsic value.</li>
-            <li><strong>Portfolio manifest → Steps 12 and 13:</strong> use supplied position data or clearly labeled defaults.</li>
+            <li><strong>Portfolio manifest → Steps 12 and 13:</strong> use supplied position data or clearly labelled defaults.</li>
             <li><strong>All prior steps → later steps:</strong> use concise cited handoffs instead of duplicating whole outputs; validate each v4 sidecar before status can accept it.</li>
           </ul>
         </section>
@@ -484,5 +472,11 @@ Primary web: [Company filing](https://example.com/filing), published YYYY-MM-DD<
     </div>
     <a href="../">Return to the library</a>
   </footer>
+<!-- bv-end:start -->
+<footer class="bv-footer">
+    <div><strong>© 2026 BiotechVision</strong><a href="mailto:hello@biotechvision.co.uk">hello@biotechvision.co.uk</a></div>
+    <nav aria-label="Footer"><a href="/reports/">Reports</a><a href="/research/">Research</a><a href="/token-cost-pulse/">Token Cost Pulse</a><a href="/omics-pulse/">Omics Pulse</a><a href="/el-nino/">El Niño</a><a href="/contact.html">Contact</a><a href="/privacy.html#analytics">Privacy and analytics</a></nav>
+  </footer>
+<!-- bv-end:end -->
 </body>
 </html>

@@ -52,15 +52,32 @@ for (const [directory, getLayout] of Object.entries(directories)) {
         (match, link) => match.replace(link, `<div class="bv-home-cluster">${masthead}${link}</div>`));
     }
     if (!html.includes(stylesheet)) throw new Error(`Style missing from ${directory}/${file}`);
+    // Nested reports restart their heading numbering. Shift their whole outline once.
+    if ((html.match(/<h1\b/gi) || []).length > 1) {
+      let titles = 0;
+      html = html.replace(/<(script|style)\b[^>]*>[\s\S]*?<\/\1>|<!--[\s\S]*?-->|<h([1-6])\b([^>]*)>([\s\S]*?)<\/h\2>/gi,
+        (tag, raw, level, attributes, body) => {
+          if (!level) return tag;
+          if (level === "1") titles++;
+          if (titles < 2) return tag;
+          const next = Math.min(Number(level) + 1, 6);
+          return `<h${next}${attributes}>${body}</h${next}>`;
+        });
+    }
     const labels = { docs: "Report", thesis: "Thesis", kpi: "KPI monitor", archive: "Archive" };
-    html = withNavigation(html, layout === "thesis" ? "Thesis" : labels[directory]);
+    html = withNavigation(html, layout === "thesis" ? "Thesis" : labels[directory], `${directory}/${file}`);
     if (html !== original) writeFileSync(path, html);
   }
 }
 
-for (const [directory, label] of [["help", "Analysis workflow"], ["wiki", "Stock wiki"]]) {
+// Refresh the viewer from public templates without regenerating private wiki data.
+for (const file of ["app.js", "styles.css"]) {
+  writeFileSync(new URL("wiki/assets/" + file, root), readFileSync(new URL("scripts/wiki-viewer/" + file, root)));
+}
+for (const [directory, label] of [["help", "Research methodology"], ["wiki", "Stock research wiki"]]) {
   const path = new URL(`${directory}/index.html`, root);
   const original = readFileSync(path, "utf8");
-  const html = withNavigation(original, label);
+  const source = directory === "wiki" ? readFileSync(new URL("scripts/wiki-viewer/index.html", root), "utf8") : original;
+  const html = withNavigation(source, label);
   if (html !== original) writeFileSync(path, html);
 }

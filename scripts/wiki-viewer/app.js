@@ -96,11 +96,11 @@ function formatDate(value) {
   if (!value) return "Undated";
   const date = new Date(`${value.slice(0, 10)}T00:00:00`);
   if (Number.isNaN(date.getTime())) return value;
-  return date.toLocaleDateString("en-GB", { day: "numeric", month: "short", year: "numeric" });
+  return date.toLocaleDateString("en-GB", { day: "numeric", month: "long", year: "numeric" });
 }
 
 function pageName(page) {
-  return page.displayTitle || page.title;
+  return page.id === "wiki/Stock Knowledge Wiki" ? "Stock research wiki" : page.displayTitle || page.title;
 }
 
 function searchScore(page, query) {
@@ -839,7 +839,7 @@ async function init() {
   renderGraph();
   installPanAndZoom();
   bindEvents();
-  els.graphStats.textContent = `${state.graph.stats.pages} notes · ${state.graph.stats.links} links · ${state.graph.stats.stocks} stocks`;
+  els.graphStats.textContent = `${state.graph.stats.pages} pages · ${state.graph.stats.links} links · ${state.graph.stats.stocks} stocks · Last updated ${formatDate(state.graph.stats.latestUpdated)}`;
 
   const routedId = idFromHash();
   const initialId = routedId && state.pageById.has(routedId) ? routedId : "wiki/Stock Knowledge Wiki";
