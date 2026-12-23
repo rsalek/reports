@@ -210,6 +210,26 @@
   "reports": [
     {
       "company": "El Ni\u00f1o commodity monitor",
+      "date": "2026-12-23",
+      "format_status": "current",
+      "phase": "Weekly commodity monitor",
+      "stance": "Watch / wait for physical proof",
+      "summary": "El Ni\u00f1o reached a new weekly peak, but faster Indian sugar output, strong Vietnamese coffee exports and missing cocoa proof left the AIGS case unsupported.",
+      "ticker": "ENSO",
+      "url": "docs/el-nino-commodity-monitor-2026-12-23.html"
+    },
+    {
+      "company": "El Ni\u00f1o commodity monitor",
+      "date": "2026-12-16",
+      "format_status": "current",
+      "phase": "Weekly commodity monitor",
+      "stance": "Watch / wait for physical proof",
+      "summary": "NOAA lowered the extreme-strength tail, record palm stocks and stronger coffee availability offset the climate signal, while cotton tightened without establishing a basket-wide AIGS case.",
+      "ticker": "ENSO",
+      "url": "docs/el-nino-commodity-monitor-2026-12-16.html"
+    },
+    {
+      "company": "El Ni\u00f1o commodity monitor",
       "date": "2026-12-09",
       "format_status": "current",
       "phase": "Weekly commodity monitor",
