@@ -62,7 +62,8 @@
       "stance": "Buy framework / hold at current valuation",
       "summary": "Tracks the ranked operating baseline, forward thresholds, valuation scenarios, catalysts, risks, and the next evidence required to revise the thesis.",
       "ticker": "ASML",
-      "url": "kpi/asml-latest.html",
+      "url": "kpi/asml-q2-2026.html",
+      "alternate_url": "kpi/asml-latest.html",
       "valuation": "Valuation: FCFF"
     },
     {
@@ -75,7 +76,8 @@
       "stance": "Conditional buy / watch",
       "summary": "Tracks the ranked operating baseline, forward thresholds, valuation scenarios, catalysts, risks, and the next evidence required to revise the thesis.",
       "ticker": "PL",
-      "url": "kpi/pl-latest.html",
+      "url": "kpi/planet-labs-q1-fy2027.html",
+      "alternate_url": "kpi/pl-latest.html",
       "valuation": "Valuation: REVENUE-TO-FCFF"
     },
     {

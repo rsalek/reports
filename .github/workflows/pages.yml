@@ -22,6 +22,7 @@ jobs:
           mkdir -p _site
           cp -R index.html favicon.ico assets data docs help kpi thesis wiki _site/
           if [ -d archive ]; then cp -R archive _site/; fi
+          python3 scripts/build-search-metadata.py _site
       - uses: actions/upload-pages-artifact@v4
         with:
           path: _site
