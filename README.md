@@ -102,3 +102,5 @@ When adding a new public artifact:
 ## Public report styling
 
 Follow the [BiotechVision public report design](STYLE.md) for reports, monitors and theses. `node scripts/build-library.mjs` generates the library and applies the shared design. GitHub Pages runs the same build automatically on `main` before deploying.
+
+The Pages build adds canonical tags and generates the Reports sitemap from the staged public HTML. When a dated KPI page and a `latest` page represent the same edition, set `url` to the dated page and record the alternate in `alternate_url` in `data/library.json`. Update the mapping when the alternate changes edition.
